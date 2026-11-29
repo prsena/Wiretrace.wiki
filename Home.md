@@ -54,11 +54,16 @@ Detection findings represent potential indicators of suspicious activity rather 
 | Version | 1.0.0 |
 | Primary Language | Python |
 | Application Type | Locally hosted network security analysis tool |
-| Development Status | Initial release preparation |
+| Status | Released |
+| Release Date | November 29, 2026 |
 | Automated Tests | 160 passing |
 | Test Coverage | 92% |
 | Continuous Integration | GitHub Actions |
 | Supported Formats | PCAP, PCAPNG |
+| License | MIT |
+
+## Official Release
+[View the v1.0.0 release](https://github.com/prsena/Wiretrace/releases/tag/v1.0.0)
 
 ## Documentation
 
